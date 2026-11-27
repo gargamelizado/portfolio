@@ -57,7 +57,7 @@ const socialLinks = [
     icon: <img src={LogoGithub} alt="GitHub" className={styles.socialIcon} />,
   },
   {
-    href: "https://www.linkedin.com/in/marcelo-henrique-sarzedas-justo-64841440b/",
+    href: "https://www.linkedin.com/in/marcelo-henrique-sarzedas-justo-306575452",
     label: "LinkedIn",
     icon: <span aria-hidden="true">in</span>,
   },
