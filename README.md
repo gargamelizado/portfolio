@@ -1,159 +1,158 @@
-# Portfolio Web - Marcelo Henrique
+# Portfolio
 
-Portfólio pessoal desenvolvido com React, Vite e TypeScript para apresentar perfil profissional, habilidades, experiências, projetos e contato.
+<div align="center">
 
-![Status](https://img.shields.io/badge/status-ativo-brightgreen?style=flat-square)
-![React](https://img.shields.io/badge/React-19.2.0-61dafb?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-migra%C3%A7%C3%A3o%20gradual-3178c6?style=flat-square&logo=typescript)
-![Vite](https://img.shields.io/badge/Vite-8-646cff?style=flat-square&logo=vite)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+[![Portfolio](https://img.shields.io/badge/Status-Online-34D399?style=for-the-badge)](https://github.com/gargamelizado/portfolio)
 
-## Visão Geral
+</div>
 
-O projeto é uma SPA com rotas:
+Olá! Sou Marcelo, desenvolvedor front-end com foco em interfaces modernas, experiências digitais funcionais e desenvolvimento de projetos com foco em usabilidade e visual profissional.
 
-- `/` - landing completa com Hero, About, Skills, Experience, projetos em destaque, Contact e Footer.
-- `/projects` - lista completa de projetos com filtros.
-- `/projects/:slug` - página de detalhes de um projeto.
-- `*` - página 404 controlada.
+Este repositório reúne meu portfólio pessoal, com uma seleção de projetos, estudos e demonstrações desenvolvidas ao longo da minha trajetória.
 
-Principais recursos:
+## Conecte-se comigo
 
-- React 19 com Vite.
-- Migração gradual para TypeScript em arquivos principais `.tsx` e dados `.ts`.
-- React Router DOM para navegação.
-- CSS Modules nos componentes principais e CSS global nas seções legadas.
-- Menu mobile com abertura/fechamento, backdrop, Escape e fechamento por resize.
-- Tema escuro/claro usando classe no `body` e preferência em `localStorage`.
-- Projetos centralizados em `src/data/projectsData.ts`.
-- Curadoria de projetos com `featured`, `category`, `priority`, `level`, `type` e `status`.
-- Home com projetos principais e `/projects` com todos, principais, estudos e filtros por tecnologia.
-- Formulário de contato com `VITE_CONTACT_ENDPOINT` opcional e fallback para `mailto`.
-- Fallback de SPA para GitHub Pages em `public/404.html`.
-- SEO básico com Open Graph, Twitter Card, sitemap, robots e imagem social.
+- [GitHub](https://github.com/gargamelizado)
+- [LinkedIn](https://www.linkedin.com/in/marcelo-g-48b6b5302/)
 
-## Stack
+## Visão geral
 
-- React `^19.2.0`
-- React DOM `^19.2.0`
-- React Router DOM `^7.13.2`
-- TypeScript
-- Vite
-- Vitest + Testing Library
-- ESLint `^9.39.1`
-- Prettier `3.8.1`
-- CSS Modules + CSS global
+A aplicação funciona como uma vitrine digital para apresentar:
 
+- landing pages
+- projetos de estudo e prática
+- interfaces comerciais
+- aplicações em React
+- demonstrações de projetos e entregas visuais
 
-## Estrutura Principal
+A ideia é mostrar cada trabalho com contexto, tecnologias utilizadas, links relevantes e uma visualização prática em ambiente web.
 
-```text
-portfolio/
-├── index.html
-├── package.json
-├── vite.config.ts
-├── eslint.config.js
-├── tsconfig.json
-├── tsconfig.app.json
-├── tsconfig.node.json
-├── public/
-│   ├── 404.html
-│   ├── og-image.png
-│   ├── robots.txt
-│   └── sitemap.xml
-├── src/
-│   ├── main.tsx
-│   ├── App.tsx
-│   ├── router/
-│   │   └── rotas.tsx
-│   ├── data/
-│   │   └── projectsData.ts
-│   ├── types/
-│   │   └── project.ts
-│   ├── assets/
-│   └── components/
-│       ├── Layout/
-│       ├── Header/
-│       ├── Home/
-│       ├── Hero/
-│       ├── About/
-│       ├── Skills/
-│       ├── Experience/
-│       ├── Project/
-│       ├── ProjectDetails/
-│       ├── CardProject/
-│       ├── Contact/
-│       ├── NotFound/
-│       └── Footer/
-└── docs em .md
-```
+## Tecnologias
 
-## Como Rodar
+<div align="center">
+
+| Categoria | Tecnologias |
+|---|---|
+| Front-end | React, JavaScript, CSS, HTML |
+| Build & tooling | Vite, ESLint, Vitest |
+| Navegação | React Router |
+| Deploy | Vercel |
+
+</div>
+
+## Projetos em destaque
+
+### 1. Chock Trufas em React
+- Descrição: sistema de catálogo e pedidos para uma confeitaria, com fluxo pensado para facilitar o atendimento e a conversão via WhatsApp.
+- Stack: React, Node.js, Express, API REST, JWT
+- Repositório: [Chock Trufas](https://github.com/gargamelizado/Chock-Trufas/tree/main/chock-trufas-react)
+
+### 2. Burger Heaven
+- Descrição: landing page comercial para hamburgueria com foco em identidade visual, apresentação do cardápio e conversão.
+- Stack: HTML5, CSS3, responsividade
+- Demonstração: disponível na aplicação
+
+### 3. Clínica Médica
+- Descrição: website institucional para clínica, com foco em organização visual, credibilidade e apresentação de serviços.
+- Stack: HTML5, CSS3
+- Demonstração: disponível na aplicação
+
+## Requisitos
+
+Antes de executar o projeto, certifique-se de que o ambiente possui:
+
+- Node.js 18+
+- npm
+
+## Instalação
 
 ```bash
 npm install
+```
+
+## Scripts disponíveis
+
+```bash
 npm run dev
 ```
 
-Servidor padrão do Vite: `http://localhost:5173`.
-
-## Scripts
+Inicia o servidor de desenvolvimento local.
 
 ```bash
-npm run dev       # servidor de desenvolvimento
-npm run build     # build de produção em dist/
-npm run preview   # preview do build
-npm run lint      # análise com ESLint
-npm run typecheck # validação TypeScript sem emitir arquivos
-npm run test      # Vitest em modo watch
-npm run test:run  # Vitest em execução única
+npm run build
 ```
 
-## Contato
-
-O formulário usa `VITE_CONTACT_ENDPOINT` quando a variável existir e for segura.
-
-Exemplo:
+Gera a build de produção da aplicação.
 
 ```bash
-VITE_CONTACT_ENDPOINT=https://seu-endpoint-de-contato.com
+npm run preview
 ```
 
-Sem endpoint configurado, o site abre o cliente de email do usuário com a mensagem preenchida para `marcelohdjusto@gmail.com`.
+Prepara e disponibiliza a build para visualização local.
 
-## Rotas Diretas e GitHub Pages
+```bash
+npm run test
+```
 
-O projeto usa `BrowserRouter`. Para evitar 404 em acesso direto como `/projects/chock-trufas-react`, existe um fallback em `public/404.html` que redireciona para `index.html` preservando a URL limpa.
+Executa a suíte de testes do projeto.
 
-O `index.html` lê o parâmetro temporário `spa-redirect` e restaura a rota original antes do React montar a aplicação.
+```bash
+npm run lint
+```
 
-## Alterações Recentes
+Valida o código com ESLint.
 
-- Migração gradual dos componentes principais de `.jsx` para `.tsx`.
-- Criação de `src/types/project.ts` e `src/data/projectsData.ts`.
-- Reordenação dos projetos por força técnica usando `priority`.
-- Separação entre projetos principais e projetos de estudo.
-- Filtros em `/projects`.
-- Melhorias de texto no Hero e About com foco em vaga júnior.
-- Página de detalhes de projeto mais completa.
-- Componente `NotFound` para rotas e slugs inexistentes.
-- Currículo renomeado para `Marcelo-Henrique-Curriculo.pdf`.
-- Screenshots principais convertidos para WebP.
-- Metadados de SEO, Open Graph, Twitter Card, `robots.txt`, `sitemap.xml` e `og-image.png`.
-- Testes iniciais com Vitest e Testing Library.
+## Estrutura do projeto
 
-## Qualidade Atual
+```text
+portfolio/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── router/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── public/
+├── scripts/
+├── package.json
+├── vite.config.js
+├── index.html
+├── eslint.config.js
+├── README.md
+├── vercel.json
+└── .gitignore
+```
 
-Validações executadas nesta etapa:
+## Como executar localmente
 
-- `npm run lint`
-- `npm run typecheck`
-- `npm run test:run`
-- `npm run build`
+1. Instale as dependências:
 
-## Autor
+```bash
+npm install
+```
 
-Marcelo Henrique<br>
-GitHub: [@gargamelizado](https://github.com/gargamelizado)<br>
-LinkedIn: [Marcelo Henrique Sarzedas](https://linkedin.com/in/marcelo-henrique-sarzedas-623690371/)
+2. Inicie a aplicação:
 
-Última revisão da documentação: maio de 2026.
+```bash
+npm run dev
+```
+
+3. Acesse a URL exibida no terminal, normalmente:
+
+```text
+http://localhost:5173
+```
+
+## Observações
+
+- A preparação das demonstrações dos projetos é executada automaticamente antes do desenvolvimento e da build.
+- A aplicação inclui navegação por rotas e páginas de demonstração para cada item do portfólio.
+- O projeto está preparado para deploy em ambientes como Vercel.
+
+## Licença
+
+Este projeto é de uso pessoal e acadêmico. Caso queira reutilizar parte do código ou do conteúdo, entre em contato antes de utilizar em ambiente comercial.
