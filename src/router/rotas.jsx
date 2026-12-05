@@ -22,7 +22,14 @@ export default function Rotas() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
-          <Route path="/projects" element={<Project />} />
+          <Route
+            path="/projects"
+            element={
+              <main id="main-content" aria-label="Conteúdo principal">
+                <Project />
+              </main>
+            }
+          />
           <Route path="/projects/:slug" element={<ProjectDetails />} />
           {/*
             <Route

@@ -6,13 +6,18 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
+.github
 
+robots.txt
+.tsupgrader
+.github
 node_modules
 dist
 dist-ssr
 *.local
 .env
 public/project-demos/
+robots.txt
 
 # Editor directories and files
 .vscode
