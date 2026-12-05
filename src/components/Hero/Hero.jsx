@@ -3,7 +3,7 @@
  */
 import { Link } from 'react-router-dom'
 import style from './Hero.module.css'
-import Perfil from '../../assets/foto perfil.jpeg'
+import Perfil from '../../assets/foto perfil.png'
 import Cv from '../cv/Marcelo-Henrique-Curriculo.pdf'
 
 export default function Hero() {
