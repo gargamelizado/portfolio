@@ -12,6 +12,7 @@ robots.txt
 .tsupgrader
 .github
 node_modules
+build
 dist
 dist-ssr
 *.local
