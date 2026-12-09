@@ -45,17 +45,12 @@ A ideia é mostrar cada trabalho com contexto, tecnologias utilizadas, links rel
 
 ## Projetos em destaque
 
-### 1. Chock Trufas em React
-- Descrição: sistema de catálogo e pedidos para uma confeitaria, com fluxo pensado para facilitar o atendimento e a conversão via WhatsApp.
-- Stack: React, Node.js, Express, API REST, JWT
-- Repositório: [Chock Trufas](https://github.com/gargamelizado/Chock-Trufas/tree/main/chock-trufas-react)
-
-### 2. Burger Heaven
+### 1. Burger Heaven
 - Descrição: landing page comercial para hamburgueria com foco em identidade visual, apresentação do cardápio e conversão.
 - Stack: HTML5, CSS3, responsividade
 - Demonstração: disponível na aplicação
 
-### 3. Clínica Médica
+### 2. Clínica Médica
 - Descrição: website institucional para clínica, com foco em organização visual, credibilidade e apresentação de serviços.
 - Stack: HTML5, CSS3
 - Demonstração: disponível na aplicação

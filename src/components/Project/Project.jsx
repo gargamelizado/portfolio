@@ -15,7 +15,6 @@ const baseFilters = [
   { label: "Todos", value: "todos" },
   { label: "Principais", value: "principais" },
   { label: "Estudos", value: "estudos" },
-  { label: "React", value: "react" },
   { label: "HTML/CSS", value: "html-css" },
 ];
 
@@ -26,7 +25,6 @@ const projectMatchesFilter = (project, filter) => {
 
   if (filter === "principais") return project.category === "principal";
   if (filter === "estudos") return project.category === "estudo";
-  if (filter === "react") return normalizedTechs.includes("react") || project.type === "React";
   if (filter === "html-css") {
     return (
       project.type === "HTML/CSS" ||
@@ -64,7 +62,7 @@ export default function Project({ mode = "all" }) {
       </h1>
       <p className={styles.projectIntro}>
         {isFeaturedMode
-          ? "Projetos que combinam interfaces funcionais e responsivas com APIs e fluxos reais de negócio, incluindo o sistema de pedidos da minha própria confeitaria."
+          ? "Projetos que combinam interfaces funcionais e responsivas com experiências digitais voltadas a cenários reais de uso."
           : "Abaixo estão projetos principais e estudos práticos desenvolvidos ao longo da minha evolução como desenvolvedor, com foco em aplicação real de conceitos, qualidade de código e boa experiência de uso."}
       </p>
 

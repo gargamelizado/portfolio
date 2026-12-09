@@ -14,10 +14,9 @@ describe('Project', () => {
     expect(screen.getByRole('heading', { name: 'Projetos principais' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Projetos de estudo' })).toBeInTheDocument();
 
-    fireEvent.click(screen.getByRole('button', { name: 'React' }));
+    fireEvent.click(screen.getByRole('button', { name: 'HTML/CSS' }));
 
-    expect(screen.getByRole('button', { name: 'React' })).toHaveAttribute('aria-pressed', 'true');
-    expect(screen.getByRole('heading', { name: 'Chock Trufas em React' })).toBeInTheDocument();
-    expect(screen.queryByRole('heading', { name: 'Burger Heaven' })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'HTML/CSS' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('heading', { name: 'Burger Heaven' })).toBeInTheDocument();
   });
 });

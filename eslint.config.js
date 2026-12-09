@@ -16,7 +16,6 @@ export default defineConfig([
     'src/components/Project/devmedia/**',
     'src/components/Project/mentoria/**',
     'src/components/Project/proprio/**',
-    'src/components/Project/proprio/chock-trufas-react/**',
     '**/.next/**',
     '**/coverage/**',
     '**/build/**',

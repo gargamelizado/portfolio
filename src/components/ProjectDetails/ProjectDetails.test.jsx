@@ -14,12 +14,6 @@ const renderDetailsRoute = (path) => {
 };
 
 describe('ProjectDetails', () => {
-  it('não mostra o projeto em manutenção', () => {
-    renderDetailsRoute('/projects/chock-trufas-react');
-
-    expect(screen.getByRole('heading', { name: 'Projeto não encontrado' })).toBeInTheDocument();
-  });
-
   it('trata slug inexistente com estado controlado', () => {
     renderDetailsRoute('/projects/slug-inexistente');
 
