@@ -11,12 +11,12 @@ import ParqueLogin from '../components/Project/img/pagina-login.webp';
 import LinkBioNeymar from '../components/Project/img/LinkBio-do-Neymar-Jr-.webp';
 import BurgerHeaven from '../components/Project/img/BURGER-HEAVEN.webp';
 import ChockTrufas from '../components/Project/img/Chock-Trufas.webp';
-import ChockTrufasReact from '../components/Project/img/Chock Trufas React.webp';
 
 const demoUrl = (path) => `${import.meta.env.BASE_URL}${path}`;
 
 export const projectsData = [
-  {
+  // Em manutenção: mantenha este projeto oculto até o site voltar ao ar.
+  /* {
     id: 1,
     slug: 'chock-trufas-react',
     title: 'Chock Trufas em React',
@@ -52,7 +52,7 @@ export const projectsData = [
       'Evoluir a página de compra com validações e estados mais completos.',
       'Migrar os pedidos do armazenamento em JSON para um banco de dados persistente.',
     ],
-  },
+  } */
   {
     id: 2,
     slug: 'burger-heaven',

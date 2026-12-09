@@ -6,7 +6,7 @@ import CardProject from './CardProject';
 
 describe('CardProject', () => {
   it('renderiza título, tecnologias e ações principais', () => {
-    const project = projectsData.find((item) => item.slug === 'chock-trufas-react');
+    const project = projectsData.find((item) => item.slug === 'burger-heaven');
 
     expect(project).toBeDefined();
     if (!project) return;
@@ -18,7 +18,7 @@ describe('CardProject', () => {
     );
 
     expect(screen.getByRole('heading', { name: project.title })).toBeInTheDocument();
-    expect(screen.getByText('React')).toBeInTheDocument();
+    expect(screen.getByText('HTML5')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Detalhes' })).toHaveAttribute(
       'href',
       `/projects/${project.slug}`

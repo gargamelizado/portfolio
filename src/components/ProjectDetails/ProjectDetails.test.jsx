@@ -14,13 +14,10 @@ const renderDetailsRoute = (path) => {
 };
 
 describe('ProjectDetails', () => {
-  it('mostra dados do projeto quando o slug existe', () => {
+  it('não mostra o projeto em manutenção', () => {
     renderDetailsRoute('/projects/chock-trufas-react');
 
-    expect(screen.getByRole('heading', { name: 'Chock Trufas em React' })).toBeInTheDocument();
-    expect(screen.getByText('O que pratiquei neste projeto')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Repositório' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Ver website' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Projeto não encontrado' })).toBeInTheDocument();
   });
 
   it('trata slug inexistente com estado controlado', () => {
