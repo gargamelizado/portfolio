@@ -10,6 +10,22 @@ footer {
   border-top: 1px solid rgba(59, 130, 246, 0.1);
 }
 
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer-nav a {
+  color: #bfdbfe;
+}
+
+footer p {
+  margin: 0;
+}
+
 /* Tablet (720px - 1024px) */
 @media (max-width: 1024px) {
   footer {

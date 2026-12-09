@@ -4,6 +4,18 @@ import { describe, expect, it } from 'vitest';
 import Project from './Project';
 
 describe('Project', () => {
+  it('uses a second-level heading for the featured section', () => {
+    render(
+      <MemoryRouter>
+        <Project mode="featured" />
+      </MemoryRouter>
+    );
+
+    expect(
+      screen.getByRole('heading', { name: 'Projetos em destaque', level: 2 })
+    ).toBeInTheDocument();
+  });
+
   it('filtra projetos sem recarregar a página', () => {
     render(
       <MemoryRouter>

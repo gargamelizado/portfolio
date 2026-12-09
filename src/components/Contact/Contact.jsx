@@ -127,7 +127,17 @@ export default function Contact() {
   return (
     <section id="contact">
       <h2>Vamos conversar</h2>
-      <form onSubmit={handleSubmit} className="contact-form" noValidate>
+      <p className="contact-email">
+        <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+      </p>
+      <form
+        onSubmit={handleSubmit}
+        className="contact-form"
+        noValidate
+        aria-label="Enviar mensagem para Marcelo Henrique"
+        toolname="send_contact_message"
+        tooldescription="Enviar uma mensagem para Marcelo Henrique pelo formulário de contato do portfólio."
+      >
         <div className="form-group">
           <label htmlFor="contact-name">Nome</label>
           <input

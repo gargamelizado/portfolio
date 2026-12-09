@@ -12,28 +12,56 @@
       content="Portfólio de Marcelo Henrique, desenvolvedor Full Stack Júnior especializado em interfaces modernas, React, JavaScript e soluções web de alto impacto."
     />
     <meta name="theme-color" content="#1d72e2" />
-    <link rel="canonical" href="https://www.marcelohdev.com.br/" />
+    <link rel="canonical" href="https://marcelohdjusto.com/" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Marcelo Henrique",
-        "jobTitle": "Desenvolvedor Full Stack Júnior",
-        "url": "https://www.marcelohdev.com.br/",
-        "sameAs": [
-          "https://github.com/gargamelizado",
-          "https://www.linkedin.com/in/marcelo-henrique-sarzedas-justo-64841440b/"
-        ],
-        "knowsAbout": [
-          "React",
-          "JavaScript",
-          "HTML",
-          "CSS",
-          "Node.js",
-          "Express",
-          "MySQL"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://marcelohdjusto.com/#person",
+            "name": "Marcelo Henrique",
+            "jobTitle": "Desenvolvedor Full Stack Júnior",
+            "url": "https://marcelohdjusto.com/",
+            "email": "marcelohdjusto@gmail.com",
+            "sameAs": [
+              "https://github.com/gargamelizado",
+              "https://www.linkedin.com/in/marcelo-henrique-sarzedas-justo-64841440b/"
+            ],
+            "knowsAbout": [
+              "React",
+              "JavaScript",
+              "HTML",
+              "CSS",
+              "Node.js",
+              "Express",
+              "MySQL"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://marcelohdjusto.com/#website",
+            "name": "Portfólio de Marcelo Henrique",
+            "url": "https://marcelohdjusto.com/",
+            "inLanguage": "pt-BR",
+            "publisher": {
+              "@id": "https://marcelohdjusto.com/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://marcelohdjusto.com/#profile",
+            "name": "Sobre Marcelo Henrique",
+            "url": "https://marcelohdjusto.com/",
+            "isPartOf": {
+              "@id": "https://marcelohdjusto.com/#website"
+            },
+            "mainEntity": {
+              "@id": "https://marcelohdjusto.com/#person"
+            }
+          }
         ]
       }
     </script>
@@ -44,8 +72,8 @@
       content="Desenvolvedor Full Stack Júnior focado em interfaces modernas, React, JavaScript e soluções web com boa experiência de uso e alto impacto digital."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.marcelohdev.com.br/" />
-    <meta property="og:image" content="https://www.marcelohdev.com.br/og-image.png" />
+    <meta property="og:url" content="https://marcelohdjusto.com/" />
+    <meta property="og:image" content="https://marcelohdjusto.com/og-image.png" />
     <meta property="og:locale" content="pt_BR" />
 
     <meta name="twitter:card" content="summary_large_image" />
@@ -54,21 +82,33 @@
       name="twitter:description"
       content="Desenvolvedor Full Stack Júnior focado em interfaces modernas, React, JavaScript e soluções web com boa experiência de uso e alto impacto digital."
     />
-    <meta name="twitter:image" content="https://www.marcelohdev.com.br/og-image.png" />
-
-    <script>
-      (() => {
-        const params = new URLSearchParams(window.location.search);
-        const redirectPath = params.get('spa-redirect');
-        if (redirectPath && redirectPath.startsWith('/')) {
-          window.history.replaceState(null, '', redirectPath);
-        }
-      })();
-    </script>
+    <meta name="twitter:image" content="https://marcelohdjusto.com/og-image.png" />
     <title>Marcelo Henrique | Desenvolvedor Full Stack Júnior | React, JavaScript e UX</title>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>Portfólio de Marcelo Henrique</h1>
+        <p>
+          Sou desenvolvedor web com foco em front-end e base em back-end. Este portfólio reúne
+          projetos e estudos práticos de interfaces, aplicações web, React, JavaScript, Node.js,
+          HTML e CSS. Cada projeto apresenta seu contexto, tecnologias e uma demonstração.
+        </p>
+        <p>
+          Conheça minha trajetória profissional, veja os projetos ou entre em contato. Os
+          conteúdos deste portfólio são de uso pessoal e acadêmico; para reutilização comercial,
+          entre em contato antes.
+        </p>
+        <nav aria-label="Informações do portfólio">
+          <a href="/about">Sobre</a>
+          <a href="/contact">Contato</a>
+          <a href="/terms">Termos de uso</a>
+          <a href="/projects">Projetos</a>
+          <a href="mailto:marcelohdjusto@gmail.com">marcelohdjusto@gmail.com</a>
+        </nav>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

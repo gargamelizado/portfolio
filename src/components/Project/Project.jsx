@@ -49,6 +49,7 @@ export default function Project({ mode = "all" }) {
   const projects = isFeaturedMode
     ? featuredProjects
     : sortedProjects.filter((project) => projectMatchesFilter(project, activeFilter));
+  const Heading = isFeaturedMode ? "h2" : "h1";
   const mainProjects = getProjectsByCategory("principal");
   const studyProjects = getProjectsByCategory("estudo");
 
@@ -57,9 +58,9 @@ export default function Project({ mode = "all" }) {
       <p className={styles.projectEyebrow}>
         {isFeaturedMode ? "Trabalhos selecionados" : "Catálogo de projetos"}
       </p>
-      <h1 className={styles.projectTitle}>
+      <Heading className={styles.projectTitle}>
         {isFeaturedMode ? "Projetos em destaque" : "Todos os projetos"}
-      </h1>
+      </Heading>
       <p className={styles.projectIntro}>
         {isFeaturedMode
           ? "Projetos que combinam interfaces funcionais e responsivas com experiências digitais voltadas a cenários reais de uso."

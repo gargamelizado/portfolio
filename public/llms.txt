@@ -1,0 +1,12 @@
+# Portfólio de Marcelo Henrique
+
+> Portfólio pessoal de desenvolvimento web, com projetos, estudos e informações profissionais.
+
+## Páginas principais
+- [Início](https://marcelohdjusto.com/): apresentação profissional e visão geral do portfólio.
+- [Sobre](https://marcelohdjusto.com/about): trajetória e objetivos profissionais.
+- [Contato](https://marcelohdjusto.com/contact): formulário e e-mail para contato.
+- [Termos de uso](https://marcelohdjusto.com/terms): condições de reutilização do conteúdo.
+
+## Projetos
+- [Todos os projetos](https://marcelohdjusto.com/projects): projetos principais e estudos práticos.

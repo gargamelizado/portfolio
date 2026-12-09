@@ -1,0 +1,45 @@
+.trust-page {
+  max-width: 1000px;
+  min-height: 60vh;
+  margin: 0 auto;
+  padding: 8rem 1.5rem 2rem;
+  color: var(--text-main);
+}
+
+.trust-page > h1 {
+  margin: 0 0 2rem;
+  color: var(--text-strong);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  text-align: center;
+}
+
+.trust-page #about {
+  margin: 0 auto;
+}
+
+.terms-content {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 2rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  background: var(--surface-soft);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.terms-content p + p {
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 720px) {
+  .trust-page {
+    padding: 7rem 1rem 1.5rem;
+  }
+
+  .terms-content {
+    padding: 1.25rem;
+    font-size: 1rem;
+  }
+}

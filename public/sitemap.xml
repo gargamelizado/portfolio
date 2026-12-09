@@ -1,15 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.marcelohdev.com.br/</loc>
+    <loc>https://marcelohdjusto.com/</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://www.marcelohdev.com.br/projects</loc>
+    <loc>https://marcelohdjusto.com/about</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://www.marcelohdev.com.br/projects/burger-heaven</loc>
+    <loc>https://marcelohdjusto.com/contact</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-    <loc>https://www.marcelohdev.com.br/projects/chock-trufas</loc>
+    <loc>https://marcelohdjusto.com/terms</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
+  <url>
+    <loc>https://marcelohdjusto.com/projects</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url><loc>https://marcelohdjusto.com/projects/burger-heaven</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/chock-trufas</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/alfa-tech</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/cafeteria</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/clinica-medica</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/pet-shop</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/pousada-secreta</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/agencia-de-viagens</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/imobiliaria</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/padaria</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/divulgacao-livro</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/linkbio-neymar</loc></url>
+  <url><loc>https://marcelohdjusto.com/projects/parque-login</loc></url>
 </urlset>

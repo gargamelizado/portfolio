@@ -3,10 +3,10 @@
  */
 import './About.css';
 
-export default function About() {
+export default function About({ showHeading = true }) {
   return (
     <section id="about">
-      <h2>Sobre Mim</h2>
+      {showHeading ? <h2>Sobre Mim</h2> : null}
       <div className="about-content">
         <p>
           Sou Marcelo Henrique, desenvolvedor web com foco em front-end e base sólida em back-end.

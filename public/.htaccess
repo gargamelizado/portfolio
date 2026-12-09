@@ -1,7 +1,22 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  RewriteCond %{REQUEST_METHOD} =GET
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^$ /index.md [L]
+
   RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^ /index.html [L]
+  RewriteRule ^(about|contact|terms|projects)/?$ /index.html [L]
+  RewriteRule ^projects/(burger-heaven|chock-trufas|alfa-tech|cafeteria|clinica-medica|pet-shop|pousada-secreta|agencia-de-viagens|imobiliaria|padaria|divulgacao-livro|linkbio-neymar|parque-login)/?$ /index.html [L]
+</IfModule>
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header always set Link "<https://marcelohdjusto.com/llms.txt>; rel=describedby"
+  Header always merge Vary Accept
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType text/markdown .md
 </IfModule>

@@ -21,6 +21,11 @@
   margin: 0 auto;
 }
 
+.contact-email {
+  margin: 0 0 1.5rem;
+  text-align: center;
+}
+
 .form-group {
   margin-bottom: 1.5rem;
 }

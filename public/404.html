@@ -3,15 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Redirecionando | Marcelo Henrique</title>
-    <script>
-      (() => {
-        const path = window.location.pathname + window.location.search + window.location.hash;
-        window.location.replace('/?spa-redirect=' + encodeURIComponent(path));
-      })();
-    </script>
+    <title>Página não encontrada | Marcelo Henrique</title>
   </head>
   <body>
-    <p>Redirecionando para o portfólio...</p>
+    <main>
+      <h1>Página não encontrada</h1>
+      <p>O endereço acessado não existe ou foi movido.</p>
+      <nav aria-label="Navegação">
+        <a href="/">Voltar para o início</a>
+        <a href="/projects">Ver projetos</a>
+      </nav>
+    </main>
   </body>
 </html>
