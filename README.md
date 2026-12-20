@@ -39,7 +39,7 @@ A ideia é mostrar cada trabalho com contexto, tecnologias utilizadas, links rel
 | Front-end | React, JavaScript, CSS, HTML |
 | Build & tooling | Vite, ESLint, Vitest |
 | Navegação | React Router |
-| Deploy | Vercel |
+| Deploy | Hostinger Node.js |
 
 </div>
 
@@ -99,6 +99,18 @@ npm run lint
 ```
 
 Valida o código com ESLint.
+
+## Deploy na Hostinger
+
+Execute a aplicação como um serviço Node.js (não no modo de publicação estática):
+
+- Node.js 22
+- Build: `npm run build`
+- Arquivo de entrada: `server.js` (ou comando de início `npm start`)
+- O servidor entrega os arquivos de `dist/` e o endpoint MCP em `/mcp`.
+
+O Server Card fica em `/.well-known/mcp/server-card.json`. O servidor MCP oferece ferramentas
+somente de leitura para consultar o resumo do portfólio e listar as páginas públicas.
 
 ## Estrutura do projeto
 

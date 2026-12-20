@@ -1,0 +1,17 @@
+{
+  "name": "Marcelo Henrique Portfolio MCP Server",
+  "version": "1.0.0",
+  "endpoint": "https://marcelohdjusto.com/mcp",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "get_portfolio_overview",
+        "description": "Read the public Markdown overview of Marcelo Henrique's portfolio."
+      },
+      {
+        "name": "list_public_pages",
+        "description": "List public portfolio and project URLs from the sitemap."
+      }
+    ]
+  }
+}
